@@ -48,7 +48,32 @@ SubFolders are supported, resulting in a URL like: `coui://ail/nestedFolder/Your
 
 
 
-# Using the code API
+# Using the code API (Custom Folders)
+This method allows for more dynamic icon maps, while keeping it simple.
+
+
+This uses a similar approach to the first folder method, except that it allows you to set a custom folder instead of just the one in your mod folder.
+
+To do that, you'll need to include a specific method in your `IMod` class like so:
+```
+public static IEnumerable<string> GetIconsRootFolders(string style) // parameter is optional
+{
+    yield return Path.Combine(EnvPath.kUserDataPath, "ModsData", "ModName", "Resources");
+}
+```
+
+You can also remove the `string style` parameter if you do not need it. Otherwise, the value of that `style` parameter represents the selected icon style selected by the user in Asset Icon Library's options. These include:
+* White
+* Colored
+* ColoredPropless
+
+
+Just like the folder method, Asset Icon Library will take care of mapping your image files to assets based on file names.
+
+
+
+
+# Using the code API (Asset Map)
 This last method allows for even more customization, using a code mod to dynamically map out asset icons.
 
 
@@ -56,7 +81,7 @@ This uses a similar approach to the previous Asset Map method, except that the d
 
 To do that, you'll need to include a specific method in your `IMod` class like so:
 ```
-public static Dictionary<string, string> GetIconsMap(string style)
+public static Dictionary<string, string> GetIconsMap(string style) // parameter is optional
 {
     if (Settings.FlagType == Style1)
     {
