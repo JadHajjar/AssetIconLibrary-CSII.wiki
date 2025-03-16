@@ -1,1 +1,2 @@
 # [API Guide To Creating An Icon Pack Mod](https://github.com/JadHajjar/AssetIconLibrary-CSII/wiki/Creating-an-Icon-Pack-mod)
+Explore how Asset Icon Library supports various ways to create your own icon pack, utilizing AIL's APIs.
