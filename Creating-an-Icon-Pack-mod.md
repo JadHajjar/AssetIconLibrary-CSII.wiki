@@ -1,4 +1,4 @@
-Asset Icon Library supports various ways to create your own icon pack, utilizing AIL's APIs. There's 3 ways that you can use, we'll go over them in this guide.
+Asset Icon Library supports various ways to create your own icon pack, utilizing AIL's APIs. There's 4 ways that you can use, we'll go over them in this guide.
 
 > In all cases, AIL supports any image types, including most popularly PNGs, SVGs, and JPEGs.
 >
